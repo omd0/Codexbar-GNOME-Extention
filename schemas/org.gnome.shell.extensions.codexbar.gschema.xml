@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.codexbar"
+          path="/org/gnome/shell/extensions/codexbar/">
+
+    <!-- General -->
+    <key name="show-indicator" type="b">
+      <default>true</default>
+      <summary>Show panel indicator</summary>
+      <description>Whether to show the CodexBar indicator in the panel.</description>
+    </key>
+
+    <key name="refresh-interval" type="i">
+      <default>120</default>
+      <summary>Refresh interval (seconds)</summary>
+      <description>How often to poll the codexbar CLI for updated data. 0 = manual only.</description>
+    </key>
+
+    <key name="codexbar-path" type="s">
+      <default>''</default>
+      <summary>Path to codexbar binary</summary>
+      <description>Full path to the codexbar CLI binary. Leave empty to search PATH.</description>
+    </key>
+
+    <key name="panel-position" type="s">
+      <default>'right'</default>
+      <summary>Panel position</summary>
+      <description>Where to place the indicator: left, center, or right.</description>
+    </key>
+
+    <!-- Provider toggles -->
+    <key name="provider-codex" type="b">
+      <default>true</default>
+      <summary>Enable Codex provider</summary>
+    </key>
+    <key name="provider-claude" type="b">
+      <default>true</default>
+      <summary>Enable Claude provider</summary>
+    </key>
+    <key name="provider-cursor" type="b">
+      <default>true</default>
+      <summary>Enable Cursor provider</summary>
+    </key>
+    <key name="provider-gemini" type="b">
+      <default>true</default>
+      <summary>Enable Gemini provider</summary>
+    </key>
+    <key name="provider-opencode" type="b">
+      <default>false</default>
+      <summary>Enable OpenCode provider</summary>
+    </key>
+    <key name="provider-factory" type="b">
+      <default>false</default>
+      <summary>Enable Droid (Factory) provider</summary>
+    </key>
+    <key name="provider-antigravity" type="b">
+      <default>false</default>
+      <summary>Enable Antigravity provider</summary>
+    </key>
+    <key name="provider-copilot" type="b">
+      <default>false</default>
+      <summary>Enable Copilot provider</summary>
+    </key>
+    <key name="provider-zai" type="b">
+      <default>false</default>
+      <summary>Enable z.ai provider</summary>
+    </key>
+    <key name="provider-minimax" type="b">
+      <default>false</default>
+      <summary>Enable MiniMax provider</summary>
+    </key>
+    <key name="provider-kimi" type="b">
+      <default>false</default>
+      <summary>Enable Kimi provider</summary>
+    </key>
+    <key name="provider-kimik2" type="b">
+      <default>false</default>
+      <summary>Enable Kimi K2 provider</summary>
+    </key>
+    <key name="provider-kiro" type="b">
+      <default>false</default>
+      <summary>Enable Kiro provider</summary>
+    </key>
+    <key name="provider-vertexai" type="b">
+      <default>false</default>
+      <summary>Enable Vertex AI provider</summary>
+    </key>
+    <key name="provider-augment" type="b">
+      <default>false</default>
+      <summary>Enable Augment provider</summary>
+    </key>
+    <key name="provider-jetbrains" type="b">
+      <default>false</default>
+      <summary>Enable JetBrains AI provider</summary>
+    </key>
+    <key name="provider-amp" type="b">
+      <default>false</default>
+      <summary>Enable Amp provider</summary>
+    </key>
+    <key name="provider-synthetic" type="b">
+      <default>false</default>
+      <summary>Enable Synthetic provider</summary>
+    </key>
+
+    <!-- Display -->
+    <key name="show-percentage" type="b">
+      <default>true</default>
+      <summary>Show percentage in panel</summary>
+      <description>Display usage percentage text next to the icon in the panel.</description>
+    </key>
+
+    <key name="show-provider-name" type="b">
+      <default>false</default>
+      <summary>Show provider name in panel</summary>
+      <description>Display the provider name next to the icon.</description>
+    </key>
+
+    <key name="compact-menu" type="b">
+      <default>false</default>
+      <summary>Compact menu</summary>
+      <description>Use a more compact layout in the dropdown menu.</description>
+    </key>
+
+  </schema>
+</schemalist>

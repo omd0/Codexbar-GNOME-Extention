@@ -1,0 +1,10 @@
+{
+    "name": "CodexBar",
+    "description": "Monitor AI provider usage and credits (Claude, Codex, Cursor, Gemini, and 13 more) from the GNOME panel. CLI wrapper around the codexbar binary.",
+    "uuid": "codexbar@omd0.github.io",
+    "shell-version": ["45", "46", "47", "48", "49"],
+    "version": 1,
+    "url": "https://github.com/omd0/Codexbar-GNOME-Extention",
+    "settings-schema": "org.gnome.shell.extensions.codexbar",
+    "gettext-domain": "codexbar"
+}

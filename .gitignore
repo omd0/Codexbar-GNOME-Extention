@@ -1,0 +1,9 @@
+*.compiled
+schemas/gschemas.compiled
+*.zip
+*.shell-extension.zip
+node_modules/
+.idea/
+.vscode/
+*~
+*.swp

@@ -1,0 +1,113 @@
+/* CodexBar GNOME Extension Styles */
+
+/* Panel indicator */
+.codexbar-indicator {
+    padding: 0 4px;
+}
+
+.codexbar-panel-label {
+    margin-left: 4px;
+    font-size: 11px;
+}
+
+/* Provider header */
+.codexbar-provider-header {
+    spacing: 8px;
+    padding: 4px 0;
+}
+
+.codexbar-provider-name {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.codexbar-error-badge {
+    background-color: rgba(224, 36, 36, 0.8);
+    color: white;
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-size: 10px;
+    margin-left: 8px;
+}
+
+.codexbar-error-text {
+    color: rgba(224, 36, 36, 0.9);
+    font-style: italic;
+}
+
+/* Rate row */
+.codexbar-rate-row {
+    spacing: 8px;
+    padding: 2px 0;
+}
+
+.codexbar-rate-label {
+    min-width: 80px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 12px;
+}
+
+/* Usage bar */
+.codexbar-bar-outer {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 4px;
+    width: 80px;
+    height: 8px;
+}
+
+.codexbar-bar-fill {
+    border-radius: 4px;
+    height: 8px;
+}
+
+.codexbar-bar-fill.usage-good {
+    background-color: rgba(46, 204, 113, 0.9);
+}
+
+.codexbar-bar-fill.usage-warning {
+    background-color: rgba(241, 196, 15, 0.9);
+}
+
+.codexbar-bar-fill.usage-critical {
+    background-color: rgba(231, 76, 60, 0.9);
+}
+
+/* Percentage text */
+.codexbar-pct {
+    min-width: 36px;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: right;
+}
+
+.codexbar-pct.usage-good {
+    color: rgba(46, 204, 113, 1.0);
+}
+
+.codexbar-pct.usage-warning {
+    color: rgba(241, 196, 15, 1.0);
+}
+
+.codexbar-pct.usage-critical {
+    color: rgba(231, 76, 60, 1.0);
+}
+
+/* Reset countdown */
+.codexbar-reset {
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 11px;
+    min-width: 48px;
+}
+
+/* Subtle metadata */
+.codexbar-subtle {
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 11px;
+}
+
+/* Footer */
+.codexbar-footer {
+    color: rgba(255, 255, 255, 0.35);
+    font-size: 10px;
+    padding: 4px 0;
+}
